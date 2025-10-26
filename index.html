@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Annual Trievel Christmas Party</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom, #fffdf9, #f8f8f8);
+      color: #000000;
+      margin: 0;
+      padding: 2rem;
+      line-height: 1.6;
+    }
+
+    main {
+      max-width: 700px;
+      margin: 0 auto;
+      text-align: center;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      padding: 2rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      color: #b30000;
+    }
+
+    h1::before,
+    h1::after {
+      content: "🎄";
+      margin: 0 10px;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      margin-top: 1.5rem;
+      margin-bottom: 0.3rem;
+      color: #006400;
+    }
+
+    p {
+      margin-bottom: 1rem;
+    }
+
+    a {
+      color: #b30000;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 2rem;
+      color: #006400;
+    }
+
+    .image-container {
+      text-align: center;
+      margin: 1.2rem auto 1rem;
+    }
+
+    .image-container img {
+      width: 12%;
+      height: auto;
+      display: inline-block;
+    }
+
+    hr.divider {
+      border: none;
+      border-top: 2px solid rgba(0, 0, 0, 0.8);
+      width: 20%;
+      margin: 1.8rem auto;
+      border-radius: 4px;
+      height: 0;
+      overflow: visible;
+    }
+
+    /* Responsive layout */
+    @media (max-width: 480px) {
+      body {
+        padding: 1rem;
+      }
+      h1 {
+        font-size: 1.6rem;
+      }
+      main {
+        padding: 1.5rem;
+      }
+      .map-links a {
+        display: block !important;
+        margin: 8px 0 !important;
+      }
+      .image-container img {
+        width: 20%;
+      }
+    }
+
+    /* Phone hover effect */
+    a[href^="tel:"]:hover {
+      color: #ff3333 !important;
+      text-decoration: underline !important;
+    }
+
+    /* Map link hover colors */
+    .map-links a[href*="google"]:hover {
+      color: #ff3333 !important;
+    }
+    .map-links a[href*="apple"]:hover {
+      color: #00a000 !important;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Annual Trievel Christmas Party</h1>
+
+    <!-- WHERE SECTION -->
+    <h2>Where</h2>
+    <p>
+      Jimmy Kramer’s Peanut Bar<br />
+      322 Penn Street<br />
+      Reading, PA<br />
+      (Parking on Cherry Street between 3rd and 4th Street)
+    </p>
+
+    <div class="image-container">
+      <img src="Peanut Bar Logo.jpg" alt="Logo of Jimmy Kramer’s Peanut Bar, the event venue" />
+    </div>
+
+    <div class="map-links" style="margin-top: 0.8rem; text-align: center;">
+      <a href="https://maps.app.goo.gl/ujzsFSWPHyrixMZ37"
+         target="_blank"
+         style="display:inline-block; margin:6px 12px; text-decoration:none; font-weight:600; color:#b30000; transition:color 0.3s ease;">
+        <img src="Google Maps.png"
+             alt="Google Maps icon"
+             style="width:20px; height:20px; vertical-align:middle; margin-right:6px;">
+        Google Maps
+      </a>
+
+      <a href="https://maps.apple.com/?address=322%20Penn%20Street,%20Reading,%20PA"
+         target="_blank"
+         style="display:inline-block; margin:6px 12px; text-decoration:none; font-weight:600; color:#006400; transition:color 0.3s ease;">
+        <img src="Apple Maps.jpg"
+             alt="Apple Maps icon"
+             style="width:20px; height:20px; vertical-align:middle; margin-right:6px;">
+        Apple Maps
+      </a>
+    </div>
+
+    <hr class="divider" />
+
+    <!-- WHEN SECTION -->
+    <h2>When</h2>
+    <p>
+      📅 Saturday, January 17, 2026<br />
+      4:00 PM
+    </p>
+
+    <hr class="divider" />
+
+    <!-- RSVP SECTION -->
+    <h2>RSVP</h2>
+    <p style="font-size:1.1rem; font-weight:700; color:#b30000; margin-bottom:0.8rem;">
+      RSVP by Saturday, January 3, 2026
+    </p>
+    <p style="margin-top:0; font-weight:500;">
+      Call or text:
+    </p>
+
+    <div style="text-align:center; margin-top:0.6rem;">
+      <p style="margin:0.5rem 0;">
+        <span style="color:#b30000; font-weight:600;">
+          📱 Laurie:
+        </span>
+        <a href="tel:6109144931"
+           style="text-decoration:none; color:#006400; font-weight:600; transition:color 0.3s ease;">
+           610.914.4931
+        </a>
+      </p>
+
+      <p style="margin:0.5rem 0;">
+        <span style="color:#b30000; font-weight:600;">
+          📱 Scott:
+        </span>
+        <a href="tel:4847973497"
+           style="text-decoration:none; color:#006400; font-weight:600; transition:color 0.3s ease;">
+           484.797.3497
+        </a>
+      </p>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <p style="
+        font-size:1.3rem;
+        font-weight:700;
+        color:#b30000;
+        margin-bottom:0.4rem;
+        letter-spacing:0.5px;
+      ">
+        🎉 We can’t wait to celebrate with you! 🎉
+      </p>
+      <p style="
+        font-size:0.95rem;
+        color:#006400;
+        font-style:italic;
+        margin-top:0;
+      ">
+        — Scott and Laurie —
+      </p>
+    </footer>
+  </main>
+</body>
+</html>
